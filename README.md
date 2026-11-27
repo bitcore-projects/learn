@@ -79,7 +79,7 @@ The advice assumes you hold your own keys. Nothing here asks for a recovery phra
 - [What happened to Copay and what to do with old wallets](https://github.com/bitcore-projects/learn/blob/HEAD/how-to/copay-wallet-history.md) helps owners of older wallets.
 - [Bitcore, Bitcoin Core and BTX: avoiding name confusion](https://github.com/bitcore-projects/learn/blob/HEAD/how-to/bitcore-vs-bitcoin-core.md) untangles three names that look alike.
 
-## How to install Bitcore Wallet
+## How to install Bitcore Wallet.
 
 ### Windows
 Quick install (CMD):
